@@ -1,0 +1,8 @@
+# robots.txt for Personal Brand Website
+# Allow all crawlers to index the site
+
+User-agent: *
+Allow: /
+
+# Sitemap (optional - not implemented)
+# Sitemap: https://yourdomain.com/sitemap.xml
